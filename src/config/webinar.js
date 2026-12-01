@@ -47,7 +47,7 @@ const schedule = {
     : null,
   summary: [date, time].filter(Boolean).join(' · '),
 }
-const originalPrice = 499
+const originalPrice = 199
 const showOriginalPrice = true
 const { price, currency } = baseConfig.registration
 const displayOriginalPrice = showOriginalPrice && Number.isFinite(originalPrice) && originalPrice > price

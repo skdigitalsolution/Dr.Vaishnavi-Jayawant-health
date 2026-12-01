@@ -1,4 +1,4 @@
-const registrationPrice = 199
+const registrationPrice = 49
 const currency = 'INR'
 
 export const webinarConfig = {
