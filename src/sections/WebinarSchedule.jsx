@@ -1,12 +1,13 @@
 import { motion, useReducedMotion } from 'framer-motion'
 import { CalendarDays, Clock, Languages, Ticket, Timer, Video } from 'lucide-react'
 import RegistrationButton from '../components/common/RegistrationButton'
+import PriceDisplay from '../components/common/PriceDisplay'
 import webinarConfig from '../config/webinar'
 import { responsiveReveal } from '../utils/premiumMotion'
 import '../styles/animations.css'
 import './webinar-schedule.css'
 
-const { webinar, registration } = webinarConfig
+const { webinar } = webinarConfig
 const awaitingDetails = 'To be confirmed'
 const details = [
   { Icon: CalendarDays, label: 'Webinar Date', value: webinar.date, description: 'Live Masterclass' },
@@ -14,7 +15,7 @@ const details = [
   { Icon: Timer, label: 'Duration', value: webinar.duration ?? awaitingDetails, description: 'Interactive Session' },
   { Icon: Video, label: 'Platform', value: webinar.platform ?? 'Live online', description: 'Join From Anywhere' },
   { Icon: Languages, label: 'Languages', value: webinar.language ?? awaitingDetails, description: 'Live Instruction' },
-  { Icon: Ticket, label: 'Registration Fee', value: registration.displayPrice, description: 'One-Time Registration' },
+  { Icon: Ticket, label: 'Registration Fee', value: <PriceDisplay />, description: 'One-Time Registration' },
 ]
 
 export default function WebinarSchedule() {
@@ -42,8 +43,8 @@ export default function WebinarSchedule() {
                 {label}
               </dt>
               <dd>
-                <strong>{value}</strong>
-                <span>{description}</span>
+                {typeof value === 'string' ? <strong>{value}</strong> : value}
+                <span className="webinar-schedule-description">{description}</span>
               </dd>
             </motion.div>
           ))}

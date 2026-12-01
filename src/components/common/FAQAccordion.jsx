@@ -5,7 +5,7 @@ import { useId, useRef, useState } from 'react'
 export default function FAQAccordion({ items, entrance }) {
   const id = useId()
   const buttons = useRef([])
-  const [openIndex, setOpenIndex] = useState(0)
+  const [openIndex, setOpenIndex] = useState(null)
   const reducedMotion = useReducedMotion()
 
   function moveFocus(event, index) {

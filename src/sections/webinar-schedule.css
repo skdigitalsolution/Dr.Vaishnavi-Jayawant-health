@@ -83,13 +83,13 @@
   margin-block-start: 0.35rem;
 }
 
-.webinar-schedule-card dd strong {
+.webinar-schedule-card dd > strong {
   font-size: clamp(0.875rem, 1.8vw, 1.125rem);
   font-weight: 800;
   line-height: 1.2;
 }
 
-.webinar-schedule-card dd span {
+.webinar-schedule-description {
   color: #d6d3d1;
   font-size: clamp(0.6875rem, 1.3vw, 0.8125rem);
   line-height: 1.35;

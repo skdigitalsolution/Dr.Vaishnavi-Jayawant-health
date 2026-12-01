@@ -14,11 +14,10 @@ export default function FAQ() {
   return (
     <section className="webinar-faq section-light" aria-labelledby="faq-title">
       <div className="faq-content">
-        <motion.p className="landing-end-label" {...entrance()}>Frequently Asked Questions</motion.p>
         <motion.h2 id="faq-title" className="faq-title" {...entrance(0.06, 12)}>
-          Still Have Questions?{' '}<span>We've Got Answers.</span>
+          Frequently Asked{' '}<span>Questions</span>
         </motion.h2>
-        <p className="landing-end-description">Everything you need to know before joining the live PCOS &amp; PCOD masterclass.</p>
+        <p className="landing-end-description">Everything you need to know before joining the PCOD &amp; PCOS Masterclass.</p>
         <FAQAccordion items={faq} entrance={entrance} />
       </div>
     </section>
