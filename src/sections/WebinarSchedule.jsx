@@ -10,7 +10,7 @@ import './webinar-schedule.css'
 const { webinar } = webinarConfig
 const awaitingDetails = 'To be confirmed'
 const details = [
-  { Icon: CalendarDays, label: 'Webinar Date', value: webinar.date, description: 'Live Masterclass' },
+  { Icon: CalendarDays, label: 'Webinar Date', value: webinar.date, description: 'Live Webinar' },
   { Icon: Clock, label: 'Webinar Time', value: webinar.time ?? awaitingDetails, description: 'Indian Standard Time' },
   { Icon: Timer, label: 'Duration', value: webinar.duration ?? awaitingDetails, description: 'Interactive Session' },
   { Icon: Video, label: 'Platform', value: webinar.platform ?? 'Live online', description: 'Join From Anywhere' },
@@ -24,7 +24,7 @@ export default function WebinarSchedule() {
   return (
     <section className="webinar-schedule" aria-labelledby="webinar-schedule-title">
       <div className="webinar-schedule-content">
-        <p className="webinar-schedule-label">Your Live Masterclass Details</p>
+        <p className="webinar-schedule-label">Your Live Webinar Details</p>
         <h2 className="webinar-schedule-title" id="webinar-schedule-title">
           Take the First Step Towards <span>Better Wellness.</span>
         </h2>

@@ -3,7 +3,7 @@ import webinarConfig from '../../config/webinar'
 import './site-header.css'
 
 const announcements = [
-  'LIVE PCOS & PCOD Masterclass',
+  'LIVE PCOS & PCOD Webinar',
   webinarConfig.webinar.summary,
   'Expert-Led Wellness Guidance',
   'Registration at Just',

@@ -7,7 +7,7 @@ import { approaches, limitations } from '../config/comparison'
 import webinarConfig from '../config/webinar'
 import './comparison.css'
 
-const benefits = ['Live Expert-Led Masterclass', 'Interactive Q&A', 'Practical Guidance']
+const benefits = ['Live Expert-Led Webinar', 'Interactive Q&A', 'Practical Guidance']
 
 export default function Comparison() {
   const reducedMotion = useReducedMotion()
@@ -69,7 +69,7 @@ export default function Comparison() {
         </motion.div>
         <motion.div className="comparison-actions" {...entrance(0.05, { y: 8 })}>
           <RegistrationButton className="comparison-registration" showArrow />
-          <ul className="comparison-benefits" aria-label="Masterclass benefits">
+          <ul className="comparison-benefits" aria-label="Webinar benefits">
             {benefits.map((benefit) => <li key={benefit}>{benefit}</li>)}
           </ul>
         </motion.div>

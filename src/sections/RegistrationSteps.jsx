@@ -25,7 +25,7 @@ export default function RegistrationSteps() {
           Your Wellness Journey Begins With{' '}<span>4 Simple Steps.</span>
         </motion.h2>
         <p className="registration-steps-description">
-          Live masterclass · {webinarConfig.webinar.summary}
+          Live webinar · {webinarConfig.webinar.summary}
         </p>
         <ol className="registration-step-grid" role="list">
           {registrationSteps.map((step, index) => (
@@ -48,7 +48,7 @@ export default function RegistrationSteps() {
 
         <motion.div className="registration-steps-closing" {...entrance(0, 8)}>
           <h3>One Registration.{' '}<span>A Meaningful First Step.</span></h3>
-          <p className="registration-steps-description">Join the live PCOS &amp; PCOD masterclass and take a more informed approach to your wellness journey.</p>
+          <p className="registration-steps-description">Join the live PCOS &amp; PCOD webinar and take a more informed approach to your wellness journey.</p>
         </motion.div>
         <motion.div className="registration-steps-actions" {...entrance(0.06, 8)}>
           <p className="registration-policy-note">{refundPolicySummary}</p>

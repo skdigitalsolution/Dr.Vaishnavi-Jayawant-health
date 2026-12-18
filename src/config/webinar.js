@@ -3,7 +3,7 @@ import { parseWebinarInstant } from '../utils/webinarTime'
 import { approvedPolicies } from './legal'
 
 const session = {
-  date: '2026-12-06',
+  date: '2026-12-27',
   startTime: '11:00',
   endTime: '13:00',
   timezone: 'Asia/Kolkata',
@@ -59,7 +59,7 @@ export const webinarConfig = {
   title: baseConfig.webinar.title,
   brand: {
     subtitle: "Women's Health & Wellness",
-    description: 'Expert-led education for informed and sustainable lifestyle choices.',
+    description: 'Expert guidance for healthier lifestyle choices.',
     logo: null,
   },
   registrationPrice: price,

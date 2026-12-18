@@ -6,15 +6,14 @@ import RegistrationButton from '../components/common/RegistrationButton'
 import './hero.css'
 
 const benefits = [
-  { Icon: Video, label: 'Live Online Masterclass' },
+  { Icon: Video, label: 'Live Online Webinar' },
   { Icon: MessageCircle, label: 'Interactive Q&A' },
   { Icon: Layers, label: 'Practical Guidance' },
 ]
 
 const headlineLines = [
-  'How Women With PCOS Can',
-  'Better Understand Their',
-  'Hormonal Health Through',
+  'Live Webinar on PCOS:',
+  'Nutrition, Hormonal Health',
 ]
 
 const { webinar } = webinarConfig
@@ -43,17 +42,17 @@ export default function Hero() {
       <div className="hero-content">
         <motion.p className="hero-badge" {...entrance(0)}>
           <span className="hero-live-dot" aria-hidden="true" />
-          LIVE PCOS &amp; PCOD MASTERCLASS
+          LIVE PCOS &amp; PCOD WEBINAR
         </motion.p>
         <motion.p className="hero-schedule" {...entrance(0.04)}><time dateTime={webinar.dateISO}>{webinar.date}</time>{webinar.time && (<> · {webinar.time}</>)}</motion.p>
         <motion.h1 id="hero-title" className="hero-title" {...entrance(0.08, { y: 16 })}>
           {headlineLines.map((line) => <span key={line}>{line}{' '}</span>)}
-          <span className="hero-title-accent gradient-text-shine">Nutrition &amp; Sustainable Habits</span>
+          <span className="hero-title-accent gradient-text-shine">&amp; Healthy Habits</span>
         </motion.h1>
         <motion.p className="hero-description" {...entrance(0.18)}>
-          A practical live masterclass with <strong>{webinarConfig.instructorName}</strong> to help you understand PCOS, explore balanced nutrition and make informed lifestyle choices for your long-term wellness.
+          A live webinar with <strong>{webinarConfig.instructorName}</strong> to understand PCOS, balanced nutrition and healthier lifestyle choices.
         </motion.p>
-        <ul className="hero-benefits" aria-label="Masterclass benefits">
+        <ul className="hero-benefits" aria-label="Webinar benefits">
           {benefits.map(({ Icon, label }, index) => (
             <motion.li key={label} {...entrance(0.26 + index * 0.07, { y: 6 })}>
               <Icon aria-hidden="true" size={20} strokeWidth={1.8} />

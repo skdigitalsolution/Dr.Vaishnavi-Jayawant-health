@@ -19,7 +19,7 @@ export default function WebinarAgenda() {
   return (
     <section className="webinar-agenda section-light" aria-labelledby="agenda-title">
       <div className="agenda-content">
-        <motion.p className="agenda-label" {...entrance()}>Inside the Live Masterclass</motion.p>
+        <motion.p className="agenda-label" {...entrance()}>Inside the Live Webinar</motion.p>
         <motion.h2 className="agenda-title" id="agenda-title" {...entrance(0.06, { y: 12 })}>
           3 Powerful Insights That Can Change{' '}
           <span>The Way You Understand PCOS.</span>
@@ -33,11 +33,11 @@ export default function WebinarAgenda() {
         <LiveQACard session={liveQA} entrance={entrance} />
         <div className="agenda-summary">
           <h3>Understand Better. Choose Wisely. Live Mindfully.</h3>
-          <p className="agenda-description">One masterclass designed to give you practical knowledge and a clearer direction for your wellness journey.</p>
+          <p className="agenda-description">One webinar designed to give you practical knowledge and a clearer direction for your wellness journey.</p>
         </div>
         <motion.div className="agenda-actions" {...entrance(0.05, { y: 8 })}>
           <RegistrationButton className="agenda-registration" showArrow />
-          <ul className="agenda-benefits" aria-label="Masterclass benefits">
+          <ul className="agenda-benefits" aria-label="Webinar benefits">
             {benefits.map((benefit) => <li key={benefit}>{benefit}</li>)}
           </ul>
         </motion.div>

@@ -9,7 +9,7 @@ import './intro-video.css'
 
 const trustItems = [
   { Icon: ShieldCheck, label: 'Secure Payment' },
-  { Icon: Video, label: 'Live Masterclass' },
+  { Icon: Video, label: 'Live Webinar' },
   { Icon: UserRoundCheck, label: 'Expert Guidance' },
 ]
 

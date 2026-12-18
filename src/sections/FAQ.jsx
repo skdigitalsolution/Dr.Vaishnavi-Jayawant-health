@@ -17,7 +17,7 @@ export default function FAQ() {
         <motion.h2 id="faq-title" className="faq-title" {...entrance(0.06, 12)}>
           Frequently Asked{' '}<span>Questions</span>
         </motion.h2>
-        <p className="landing-end-description">Everything you need to know before joining the PCOD &amp; PCOS Masterclass.</p>
+        <p className="landing-end-description">Everything you need to know before joining the PCOD &amp; PCOS Webinar.</p>
         <FAQAccordion items={faq} entrance={entrance} />
       </div>
     </section>

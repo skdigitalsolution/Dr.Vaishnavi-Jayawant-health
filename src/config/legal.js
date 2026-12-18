@@ -1,4 +1,4 @@
-export const refundPolicyText = 'The webinar registration fee is non-refundable. However, if you are unable to attend the scheduled webinar, you may attend the next available session. Our team will notify you about the upcoming webinar schedule.'
+export const refundPolicyText = 'The registration fee is non-refundable. If you miss the webinar, you can attend the next available session. Our team will notify you of the schedule.'
 export const refundPolicySummary = 'Non-refundable registration. Missed the webinar? Attend the next available session.'
 
 export const refundPolicyNotice = {

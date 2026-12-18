@@ -172,14 +172,15 @@
   border-block-start: 1px solid var(--surface-border);
   background: var(--surface-bg);
   color: var(--surface-text);
+  text-align: center;
 }
 
 .webinar-footer-content { max-width: 1200px; }
 
 .footer-top {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, auto);
-  gap: 1.5rem;
+  justify-items: center;
+  gap: 1rem;
 }
 
 .footer-brand > p:first-child {
@@ -188,7 +189,7 @@
   font-weight: 800;
 }
 
-.footer-brand img { width: auto; max-width: 9rem; height: 3rem; object-fit: contain; }
+.footer-brand img { width: auto; max-width: 9rem; height: 3rem; margin-inline: auto; object-fit: contain; }
 .footer-brand > span { display: block; color: var(--surface-text); font-size: 0.8125rem; }
 .footer-brand-description { margin-block-start: 0.625rem; font-size: 0.875rem; }
 
@@ -196,6 +197,7 @@
 .footer-support ul {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 0.5rem 0.875rem;
 }
 
@@ -219,7 +221,7 @@
 
 .footer-disclaimer {
   max-width: 62rem;
-  margin-block-start: 1.5rem;
+  margin: 1.5rem auto 0;
   color: var(--surface-text);
   font-size: 0.875rem;
   line-height: 1.65;

@@ -16,7 +16,7 @@ const icons = {
 const { statistics, recognition } = webinarConfig.credibility
 const verifiedStats = statistics.filter(({ verified }) => verified)
 const webinarHighlights = [
-  { id: 'live', Icon: Video, value: 'Live', heading: 'Online Masterclass', description: 'Join the scheduled session online.' },
+  { id: 'live', Icon: Video, value: 'Live', heading: 'Online Webinar', description: 'Join the scheduled session online.' },
   { id: 'qa', Icon: MessagesSquare, value: 'Q&A', heading: 'Interactive Discussion', description: 'Bring your questions about PCOS, nutrition and everyday habits.' },
   { id: 'nutrition', Icon: Salad, value: 'Nutrition', heading: 'Balanced Meals', description: 'Explore meal ideas using familiar Indian foods.' },
   { id: 'habits', Icon: CalendarCheck, value: 'Habits', heading: 'Everyday Wellness', description: 'Explore practical approaches to sleep, movement and stress.' },

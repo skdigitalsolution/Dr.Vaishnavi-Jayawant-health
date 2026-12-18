@@ -23,7 +23,7 @@ export default function Pricing() {
       <div className="pricing-content">
         <motion.p className="pricing-label" {...entrance()}>Your Wellness Journey Starts Here</motion.p>
         <motion.h2 id="pricing-title" className="pricing-title" {...entrance(0.06, 12)}>
-          One Masterclass.{' '}<span>A Clearer Direction.</span>
+          One Webinar.{' '}<span>A Clearer Direction.</span>
         </motion.h2>
         <p className="pricing-description">
           Everything you need to take a more informed approach towards your health, nutrition and everyday wellness.

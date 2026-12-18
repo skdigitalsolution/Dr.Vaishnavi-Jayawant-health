@@ -40,7 +40,7 @@ export const registrationSteps = [
   {
     id: 'prepare',
     stepNumber: '03',
-    title: 'Get Ready for the Masterclass',
+    title: 'Get Ready for the Webinar',
     description: reminders.confirmed
       ? 'Save the webinar date, prepare your questions and receive important session reminders.'
       : 'Save the webinar date and prepare your questions for the live session.',
@@ -50,7 +50,7 @@ export const registrationSteps = [
   {
     id: 'attend',
     stepNumber: '04',
-    title: 'Join the Live Masterclass',
+    title: 'Join the Live Webinar',
     description: `Learn directly from ${webinarConfig.instructorName}, discover practical wellness strategies and participate in the interactive Q&A session.`,
     supportingLabel: 'Live Expert-Led Learning',
     icon: Video,

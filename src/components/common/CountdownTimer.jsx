@@ -2,10 +2,10 @@ import useCountdown from '../../hooks/useCountdown'
 
 export default function CountdownTimer({ startAt, eventStatus }) {
   const remaining = useCountdown(eventStatus === 'ended' || eventStatus === 'cancelled' || eventStatus === 'live' ? null : startAt)
-  if (eventStatus === 'cancelled') return <p className="pricing-countdown-status">The Masterclass Has Been Cancelled</p>
-  if (eventStatus === 'ended') return <p className="pricing-countdown-status">The Masterclass Has Ended</p>
+  if (eventStatus === 'cancelled') return <p className="pricing-countdown-status">The Webinar Has Been Cancelled</p>
+  if (eventStatus === 'ended') return <p className="pricing-countdown-status">The Webinar Has Ended</p>
   if (eventStatus === 'live' || remaining === 0) {
-    return <p className="pricing-countdown-status">The Masterclass Is Now Live</p>
+    return <p className="pricing-countdown-status">The Webinar Is Now Live</p>
   }
   if (remaining === null) return null
 
@@ -17,8 +17,8 @@ export default function CountdownTimer({ startAt, eventStatus }) {
   ]
 
   return (
-    <div className="pricing-countdown" role="timer" aria-label="Time until the masterclass starts">
-      <p className="pricing-label">Masterclass Starts In</p>
+    <div className="pricing-countdown" role="timer" aria-label="Time until the webinar starts">
+      <p className="pricing-label">Webinar Starts In</p>
       <dl>
         {units.map(([label, value]) => (
           <div key={label}>

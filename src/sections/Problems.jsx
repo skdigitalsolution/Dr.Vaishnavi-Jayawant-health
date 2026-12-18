@@ -5,7 +5,7 @@ import RegistrationButton from '../components/common/RegistrationButton'
 import { problems } from '../config/problems'
 import './problems.css'
 
-const benefits = ['Live Expert-Led Masterclass', 'Practical Guidance', 'Interactive Q&A']
+const benefits = ['Live Expert-Led Webinar', 'Practical Guidance', 'Interactive Q&A']
 
 export default function Problems() {
   const reducedMotion = useReducedMotion()
@@ -42,7 +42,7 @@ export default function Problems() {
         </motion.div>
         <motion.div className="problems-actions" {...entrance(0.05, 8)}>
           <RegistrationButton className="problems-registration" />
-          <ul className="problems-benefits" aria-label="Masterclass benefits">
+          <ul className="problems-benefits" aria-label="Webinar benefits">
             {benefits.map((benefit) => <li key={benefit}>{benefit}</li>)}
           </ul>
         </motion.div>

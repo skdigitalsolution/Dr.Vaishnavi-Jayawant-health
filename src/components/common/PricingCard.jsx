@@ -11,7 +11,7 @@ import PriceDisplay from './PriceDisplay'
 
 const { instructorName, webinar } = webinarConfig
 const benefits = [
-  `Live Masterclass With ${instructorName}`,
+  `Live Webinar With ${instructorName}`,
   'Understanding PCOS & Hormonal Health',
   'Practical Indian Nutrition Guidance',
   'Sustainable Lifestyle Strategies',
@@ -32,7 +32,7 @@ export default function PricingCard({ entrance }) {
 
   return (
     <motion.div className="pricing-card animated-border" {...entrance(0, 12)}>
-      <p className="pricing-label">Live PCOS &amp; PCOD Masterclass</p>
+      <p className="pricing-label">Live PCOS &amp; PCOD Webinar</p>
       <p className="pricing-instructor">With {instructorName}</p>
 
       <div className="pricing-benefits">

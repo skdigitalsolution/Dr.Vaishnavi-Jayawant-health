@@ -34,11 +34,11 @@ export const doctor = {
     'Having personally experienced the challenges of PCOD, I understand the uncertainty, frustration and emotional struggles that can come with it.',
     "My personal health journey, combined with years of professional experience, has shaped my approach to women's wellness.",
     'I believe that every woman deserves guidance that respects her individual needs, understands her lifestyle and helps her make informed decisions about her health.',
-    'Through this live masterclass, I want to share practical knowledge about hormonal health, balanced nutrition and sustainable lifestyle habits.',
+    'Through this live webinar, I want to share practical knowledge about hormonal health, balanced nutrition and sustainable lifestyle habits.',
     'My goal is to help women move beyond confusing advice and approach their wellness journey with greater clarity and confidence.',
   ] : [
     webinarConfig.instructorName + ' hosts this live educational webinar on PCOS and PCOD. The session covers hormonal health, balanced nutrition and lifestyle habits that can fit into everyday life.',
-    'The masterclass includes a live Q&A about common questions on PCOS, nutrition and everyday wellness.',
+    'The webinar includes a live Q&A about common questions on PCOS, nutrition and everyday wellness.',
   ],
   personalStory: storyApproved ? {
     paragraphs: [
@@ -48,7 +48,7 @@ export const doctor = {
     ],
   } : {
     paragraphs: [
-      'Conflicting advice about food and lifestyle can make it difficult to know where to start. This masterclass explores common questions about hormonal health and shows how familiar foods can fit into balanced meals.',
+      'Conflicting advice about food and lifestyle can make it difficult to know where to start. This webinar explores common questions about hormonal health and shows how familiar foods can fit into balanced meals.',
       'The session also covers sleep, movement and stress management, with time for questions during the live Q&A.',
     ],
   },

@@ -3,7 +3,7 @@ import { BriefcaseBusiness, CircleCheck, CircleX, Flower2, HeartHandshake, House
 export const qualifications = [
   {
     id: 'positive',
-    title: 'This Masterclass Is For You If...',
+    title: 'This Webinar Is For You If...',
     icon: CircleCheck,
     points: [
       'You have been diagnosed with PCOS or PCOD.',
@@ -16,7 +16,7 @@ export const qualifications = [
   },
   {
     id: 'negative',
-    title: 'This Masterclass Is Not For You If...',
+    title: 'This Webinar Is Not For You If...',
     icon: CircleX,
     points: [
       'You are expecting overnight results.',

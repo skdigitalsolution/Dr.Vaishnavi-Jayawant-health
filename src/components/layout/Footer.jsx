@@ -3,7 +3,7 @@ import { responsiveReveal } from '../../utils/premiumMotion'
 import { Mail, MessageCircle, Phone } from 'lucide-react'
 import { useState } from 'react'
 import { contact } from '../../config/contact'
-import { approvedPolicies, configuredPageUrl, refundPolicyNotice } from '../../config/legal'
+import { approvedPolicies, configuredPageUrl } from '../../config/legal'
 import webinarConfig from '../../config/webinar'
 import PolicyModal from '../common/PolicyModal'
 import '../../sections/landing-end.css'
@@ -17,9 +17,6 @@ const supportLinks = contact.supportAvailable ? [
 const contactUrl = contact.supportAvailable
   ? configuredPageUrl(contact.contactUrl) ?? (supportLinks.length ? '#registration-support' : null)
   : null
-const footerPolicies = approvedPolicies.some(({ id }) => id === refundPolicyNotice.id)
-  ? approvedPolicies
-  : [...approvedPolicies, refundPolicyNotice]
 const copyrightYear = new Intl.DateTimeFormat('en-IN', {
   year: 'numeric',
   timeZone: webinarConfig.timezone,
@@ -42,37 +39,41 @@ export default function Footer() {
             <span>{brand.subtitle}</span>
             <p className="footer-brand-description">{brand.description}</p>
           </div>
-          <div>
-            <nav className="footer-links" aria-label="Policies and support">
-              <ul>
-                {footerPolicies.map((policy) => (
-                  <li key={policy.id}>
-                    {policy.url
-                      ? <a href={policy.url}>{policy.title}</a>
-                      : <button type="button" onClick={(event) => setSelected({ policy, trigger: event.currentTarget })}>{policy.title}</button>}
-                  </li>
-                ))}
-                {contactUrl && <li><a href={contactUrl}>Contact Us</a></li>}
-              </ul>
-            </nav>
-            {supportLinks.length > 0 && (
-              <div className="footer-support" id="registration-support">
-                <h2>Need Help With Registration?</h2>
-                <address>
+          {(approvedPolicies.length > 0 || contactUrl || supportLinks.length > 0) && (
+            <div>
+              {(approvedPolicies.length > 0 || contactUrl) && (
+                <nav className="footer-links" aria-label="Policies and support">
                   <ul>
-                    {supportLinks.map(({ Icon, label, href }) => (
-                      <li key={href}><a href={href}><Icon size={17} aria-hidden="true" />{label}</a></li>
+                    {approvedPolicies.map((policy) => (
+                      <li key={policy.id}>
+                        {policy.url
+                          ? <a href={policy.url}>{policy.title}</a>
+                          : <button type="button" onClick={(event) => setSelected({ policy, trigger: event.currentTarget })}>{policy.title}</button>}
+                      </li>
                     ))}
+                    {contactUrl && <li><a href={contactUrl}>Contact Us</a></li>}
                   </ul>
-                </address>
-              </div>
-            )}
-          </div>
+                </nav>
+              )}
+              {supportLinks.length > 0 && (
+                <div className="footer-support" id="registration-support">
+                  <h2>Need Help With Registration?</h2>
+                  <address>
+                    <ul>
+                      {supportLinks.map(({ Icon, label, href }) => (
+                        <li key={href}><a href={href}><Icon size={17} aria-hidden="true" />{label}</a></li>
+                      ))}
+                    </ul>
+                  </address>
+                </div>
+              )}
+            </div>
+          )}
         </div>
         <p className="footer-disclaimer">
-          This masterclass is intended for educational and informational purposes only. It is not a substitute for professional medical advice, diagnosis or personalised treatment. Individual experiences and outcomes may vary. Always consult a qualified healthcare professional regarding your medical condition and treatment decisions.
+          Disclaimer: This webinar is for educational purposes only and does not replace medical advice, diagnosis or treatment. Individual results may vary. Consult a qualified healthcare professional.
         </p>
-        <p className="footer-copyright">© {copyrightYear} {instructorName}. All Rights Reserved.</p>
+        <p className="footer-copyright">© {copyrightYear} {instructorName}. Maharashtra, India</p>
       </motion.div>
       {selected && <PolicyModal {...selected} onClose={() => setSelected(null)} />}
     </footer>

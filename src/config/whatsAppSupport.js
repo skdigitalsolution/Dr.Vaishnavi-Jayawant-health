@@ -10,7 +10,7 @@ const time = webinar.time?.replace(/:00\b| IST$/g, '')
 export const whatsAppSupport = {
   phone: contact.whatsapp,
   welcome: [
-    `Hello! 👋 Welcome to our LIVE PCOS & PCOD Masterclass with ${instructorName}.`,
+    `Hello! 👋 Welcome to our LIVE PCOS & PCOD Webinar with ${instructorName}.`,
     `📅 ${date}`,
     time && `⏰ ${time}`,
     `💰 Registration: ${displayPrice}`,
@@ -20,11 +20,11 @@ export const whatsAppSupport = {
   replies: [
     {
       label: 'Webinar Details',
-      message: `Hello, I would like to know more about ${instructorName}'s LIVE PCOS & PCOD Masterclass.`,
+      message: `Hello, I would like to know more about ${instructorName}'s LIVE PCOS & PCOD Webinar.`,
     },
     {
       label: 'Registration Process',
-      message: `Hello, I would like to register for the ${displayPrice} PCOS & PCOD Masterclass. Please guide me through the registration process.`,
+      message: `Hello, I would like to register for the ${displayPrice} PCOS & PCOD Webinar. Please guide me through the registration process.`,
     },
     {
       label: 'Payment Support',
