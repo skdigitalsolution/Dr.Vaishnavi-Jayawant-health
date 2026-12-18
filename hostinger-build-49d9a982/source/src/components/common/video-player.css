@@ -1,0 +1,167 @@
+﻿.intro-player {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid transparent;
+  border-radius: 24px;
+  background:
+    linear-gradient(var(--surface-bg), var(--surface-bg)) padding-box,
+    linear-gradient(125deg, #ff633f4d, #ffad70cc 34%, #ff633f52 62%, #ffad70a6) border-box;
+  box-shadow: 0 18px 44px #10090566, 0 0 36px #ff633f26;
+}
+
+.intro-poster,
+.intro-native-video,
+.intro-player-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.intro-poster,
+.intro-native-video {
+  object-fit: contain;
+}
+
+.intro-poster {
+  pointer-events: none;
+  transition: opacity 350ms ease;
+}
+
+.intro-poster[data-ready='true'] {
+  opacity: 0;
+}
+
+.intro-native-video:focus-visible {
+  outline-offset: -4px;
+}
+
+.intro-player-overlay {
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 280ms ease;
+}
+
+.intro-player-overlay[data-shown='true'] {
+  opacity: 1;
+}
+
+.intro-play-button {
+  position: relative;
+  isolation: isolate;
+  border-radius: 999px;
+  box-shadow: 0 6px 30px #ff633f80;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 180ms ease;
+}
+
+.intro-player-overlay[data-shown='true'] .intro-play-button {
+  pointer-events: auto;
+}
+
+.intro-play-button-face {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 44px;
+  padding: clamp(10px, 2vw, 16px) clamp(18px, 3.5vw, 28px);
+  overflow: hidden;
+  border-radius: inherit;
+  background: linear-gradient(115deg, #ff633f, #ffad70);
+  font-size: clamp(0.875rem, 2vw, 1.125rem);
+  font-weight: 800;
+  text-shadow: 0 1px 3px #56220c99;
+}
+
+.intro-play-button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
+.intro-player-spinner {
+  position: absolute;
+  inset: 14px 14px auto auto;
+  color: #ffad70;
+  filter: drop-shadow(0 2px 4px #000);
+  pointer-events: none;
+}
+
+.intro-player-status {
+  position: absolute;
+  inset: auto 0.75rem 0.75rem;
+  color: #fff;
+  font-size: 0.875rem;
+  text-shadow: 0 1px 4px #000;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .intro-player::after {
+    position: absolute;
+    inset: 0;
+    border: 1px solid transparent;
+    border-radius: 23px;
+    background: linear-gradient(125deg, #ffad70, transparent 50%, #ff633f) border-box;
+    mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+    opacity: 0;
+    animation: intro-video-border-shine 6s ease-in-out infinite alternate;
+    animation-play-state: paused;
+    content: '';
+  }
+
+  .intro-player[data-visible='true']::after {
+    animation-play-state: running;
+  }
+
+  .intro-player[data-visible='true'] .intro-player-spinner {
+    animation: intro-video-spin 900ms linear infinite;
+  }
+
+  .intro-player[data-visible='true'] .intro-player-overlay[data-shown='true'] .intro-play-button::before {
+    position: absolute;
+    inset: 0;
+    border: 1px solid #ffad70;
+    border-radius: inherit;
+    animation: intro-video-pulse 2.8s ease-out infinite;
+    content: '';
+  }
+
+  .intro-player[data-visible='true'] .intro-player-overlay[data-shown='true'] .intro-play-button-face::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(115deg, transparent 30%, #ffffff55 50%, transparent 70%);
+    animation: intro-video-shine 4s ease-in-out infinite;
+    pointer-events: none;
+    content: '';
+  }
+
+  .intro-play-button:active {
+    transform: scale(0.96);
+  }
+}
+
+@keyframes intro-video-border-shine {
+  to { opacity: 0.75; }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .intro-play-button:hover {
+    transform: scale(1.06);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-poster,
+  .intro-player-overlay,
+  .intro-play-button {
+    transition: none;
+  }
+}
